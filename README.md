@@ -66,3 +66,10 @@
 ## License
 
 自研技能（`skills/` 目录）以 MIT 发布；收录目录仅含链接与点评，第三方内容版权归各自作者。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
