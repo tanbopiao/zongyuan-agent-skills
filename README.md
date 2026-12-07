@@ -14,26 +14,33 @@
 
 ## 全网技能包收录
 
-以下为社区高星技能包与目录，仅做索引链接与点评，内容版权归原作者。星数为 2026-12-05 采集时点值，随每次更新刷新。
+以下为社区高星技能包与目录，仅做索引链接与点评，内容版权归原作者。星数为 2026-12-07 采集时点值，随每次更新刷新。
 
 ### 技能包
 
 | 仓库 | 星标 | 许可 | 点评 |
 | --- | --- | --- | --- |
-| [anthropics/skills](https://github.com/anthropics/skills) | 204.5k | 各技能目录 Apache-2.0 | 官方技能仓，SKILL.md 格式的参照系，学写技能先看它 |
-| [obra/superpowers](https://github.com/obra/superpowers) | 333.0k | MIT | 元技能框架：排障、测试先行、计划成文、子代理调度，方法论成体系 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 80.9k | MIT | 跨 Reddit/X/YouTube/HN 等 15+ 源的近 30 天舆情调研技能 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 341.5k | MIT | 40 件工程方法技能，按 engineering/productivity 等目录组织：规格先行、TDD、复盘、代码评审等，规格→测试→复盘成链 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 334.1k | MIT | 元技能框架：排障、测试先行、计划成文、子代理调度，方法论成体系 |
+| [anthropics/skills](https://github.com/anthropics/skills) | 205.3k | 各技能目录 Apache-2.0 | 官方技能仓，SKILL.md 格式的参照系，学写技能先看它 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126.5k | MIT | 反模板前端品味技能：一屏一事、真实截图，带真实浏览器 finish gate 门禁 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 123.1k | MIT | 26 件生产级工程技能：上下文工程、约束驱动、安全加固，工程化配套完整 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 82.9k | MIT | 六阶段安全审计：只认真实信任边界，每条发现附证据与最小修复，附沙箱执行规范 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 81.6k | MIT | 跨 Reddit/X/YouTube/HN 等 15+ 源的近 30 天舆情调研技能 |
+| [blader/humanizer](https://github.com/blader/humanizer) | 77.8k | MIT | 去 AI 腔写作技能：六类文风习惯分级处置，每句必须给读者新增信息 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 64.8k | MIT | 53 件营销技能集：CRO、文案、SEO、launch，配评测与内容检查器 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 63.4k | MIT | 面向设计师与工程师的 21 件 UI／动效技能集：审查、性能、修复成系列，附两份速查表 |
 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28.4k | MIT | 文件化计划工作流，跨会话保上下文，长任务防跑偏 |
-| [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 19.6k | MIT | 微软出品的文本空间优化器，把经验训练成可复用自然语言技能 |
+| [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 19.7k | MIT | 微软出品的文本空间优化器，把经验训练成可复用自然语言技能 |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | 8.7k | CC-BY-SA-4.0 | 安全公司技能集：漏洞检测、审计流程；注意 CC-BY-SA 传染性 |
 
 ### 目录与合集
 
 | 仓库 | 星标 | 许可 | 点评 |
 | --- | --- | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 50.9k | MIT | 3,000+ 技能合集，覆盖 Claude Code/Codex/Cursor/Gemini CLI，批量找技能的主入口 |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81.0k | 见仓库 | 精选清单，资源与工具分类清晰 |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 59.4k | 未标注标准许可 | Claude Code 生态资源总集，手工精选 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81.2k | 见仓库 | 精选清单，资源与工具分类清晰 |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 59.5k | 未标注标准许可 | Claude Code 生态资源总集，手工精选 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51.0k | MIT | 3,300+ 技能合集，覆盖 Claude Code/Codex/Cursor/Gemini CLI，批量找技能的主入口 |
 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16.0k | 见仓库 | 精选清单，侧重 Claude Code 工作流 |
 
 > 收录说明：本目录只做链接与一句话点评，不转载、不修改任何第三方内容；许可以上游仓库为准。目录每周滚动更新，收录与点评不代表推荐背书。
